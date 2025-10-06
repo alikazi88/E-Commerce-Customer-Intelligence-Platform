@@ -1,0 +1,110 @@
+# ===============================
+# E-Commerce Customer Intelligence
+# .gitignore
+# ===============================
+
+# ---- R Specific ----
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+.Rproj
+.Rapp.history
+
+# ---- Shiny ----
+shinylogs/
+rsconnect/
+app_cache/
+www/tmp/
+*.log
+*.tmp
+*.RData
+*.Rhistory
+*.Rproj.user
+*.Rproj
+
+# ---- Data ----
+data/processed/*
+!data/processed/sample_*.csv  # keep small sample datasets only
+
+# ---- CSVs & Outputs ----
+*.csv
+*.xlsx
+*.xls
+*.tsv
+*.json
+*.parquet
+*.feather
+*.rds
+
+# ---- Model Files ----
+*.pkl
+*.sav
+*.rda
+*.rds
+*.model
+*.h5
+
+# ---- Temporary / Cache ----
+.cache/
+__pycache__/
+.DS_Store
+Thumbs.db
+*.bak
+*.swp
+*.tmp
+*.zip
+*.tar.gz
+
+# ---- Logs ----
+logs/
+*.log
+nohup.out
+
+# ---- Environment & Credentials ----
+.env
+.env.local
+.env.*
+config.yml
+config.json
+secrets/
+keys/
+tokens/
+credentials.json
+
+# ---- IDE / OS ----
+.idea/
+.vscode/
+*.code-workspace
+*.iml
+
+# ---- Tableau ----
+*.hyper
+*.twb
+*.twbx
+TableauTemp/
+~$*
+
+# ---- Reports ----
+*.pdf
+*.docx
+*.pptx
+reports/temp/
+reports/drafts/
+
+# ---- Misc ----
+*.bak
+*.old
+*.orig
+*.tmp
+*.lock
+
+# ---- Ignore large artifacts but keep templates ----
+!README.md
+!TABLEAU.md
+!*.R
+!*.sql
+!requirements.txt
+!*.gitignore
+!*.yml
+!*.yaml
